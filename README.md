@@ -97,9 +97,7 @@ The columns below are those in the standard Sample Superstore dataset that are r
 
 <div align="center">
 
-![Main Dashboard](screenshots/dashboard.png)
-
-*Main dashboard with KPI cards, charts, and slicers*
+<img width="1672" height="941" alt="Image of Superstore Dashboard" src="https://github.com/user-attachments/assets/3afebfdf-f44f-4dff-af1a-10c4e4a1f8da" />
 
 </div>
 
@@ -107,19 +105,7 @@ The columns below are those in the standard Sample Superstore dataset that are r
 
 <div align="center">
 
-![Order Details](screenshots/order-details.png)
-
-*Order Details report page for transaction-level analysis*
-
-</div>
-
-### 🧭 Dashboard Overview
-
-<div align="center">
-
-![Dashboard Overview](screenshots/dashboard-overview.png)
-
-*Overall view of the dashboard layout*
+<img width="2908" height="1594" alt="superstore_order_data_HD" src="https://github.com/user-attachments/assets/3dcbfd49-ad69-4166-bb01-1a98623e1334" />
 
 </div>
 
