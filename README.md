@@ -93,6 +93,15 @@ The columns below are those in the standard Sample Superstore dataset that are r
 
 ## 🖼️ Screenshot Gallery
 
+
+### 📊 Dashboard Home Page
+
+<div align="center">
+
+<img width="2730" height="1536" alt="Home Page Of Dashboard" src="https://github.com/user-attachments/assets/c002e2e6-f233-435e-be44-01e885098683" />
+
+</div>
+
 ### 📊 Main Dashboard
 
 <div align="center">
