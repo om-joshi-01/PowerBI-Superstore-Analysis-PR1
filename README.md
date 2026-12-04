@@ -97,7 +97,8 @@ The columns below are those in the standard Sample Superstore dataset that are r
 
 <div align="center">
 
-<img width="1672" height="941" alt="Image of Superstore Dashboard" src="https://github.com/user-attachments/assets/3afebfdf-f44f-4dff-af1a-10c4e4a1f8da" />
+<img width="2752" height="1536" alt="Superstore Sales Dashboard" src="https://github.com/user-attachments/assets/cbe53536-24c6-484e-92bf-307fc2f01672" />
+
 
 </div>
 
@@ -105,7 +106,8 @@ The columns below are those in the standard Sample Superstore dataset that are r
 
 <div align="center">
 
-<img width="2908" height="1594" alt="superstore_order_data_HD" src="https://github.com/user-attachments/assets/3dcbfd49-ad69-4166-bb01-1a98623e1334" />
+<img width="2584" height="1632" alt="Dataset Of Superstore" src="https://github.com/user-attachments/assets/a9f5cc40-a90b-4ccf-a629-dce120664084" />
+
 
 </div>
 
